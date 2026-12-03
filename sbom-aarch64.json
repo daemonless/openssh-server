@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-01T11:30:48Z",
+  "generated": "2026-12-03T12:32:12Z",
   "image": "openssh-server",
   "tags": {
     "pkg-aarch64": {
       "app_version": "10.6.p2,1",
       "arch": "aarch64",
-      "generated": "2026-12-01T11:27:36Z",
+      "generated": "2026-12-03T12:28:32Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -161,7 +161,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-pam",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -379,7 +379,7 @@
     "pkg-hpn-aarch64": {
       "app_version": "10.6.p2,1",
       "arch": "aarch64",
-      "generated": "2026-12-01T11:27:42Z",
+      "generated": "2026-12-03T12:28:40Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -535,7 +535,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-pam",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -753,7 +753,7 @@
     "pkg-latest-aarch64": {
       "app_version": "10.6.p2,1",
       "arch": "aarch64",
-      "generated": "2026-12-01T11:27:39Z",
+      "generated": "2026-12-03T12:28:36Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -909,7 +909,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-pam",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -1127,7 +1127,7 @@
     "pkg-latest-hpn-aarch64": {
       "app_version": "10.6.p2,1",
       "arch": "aarch64",
-      "generated": "2026-12-01T11:27:46Z",
+      "generated": "2026-12-03T12:28:44Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1283,7 +1283,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-pam",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
