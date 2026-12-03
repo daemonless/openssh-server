@@ -18,15 +18,8 @@ SSH and SFTP into a container: one user, key or password login, optional sudo.
 | **Source** | [https://github.com/openssh/openssh-portable](https://github.com/openssh/openssh-portable) |
 | **Website** | [https://www.openssh.com/](https://www.openssh.com/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` / `pkg` | **FreeBSD Quarterly**. openssh-portable from stable, tested packages. | Most users — recommended. |
-| `pkg-latest` | **FreeBSD Latest**. openssh-portable, rolling package updates. | Alternative build. |
-| `pkg-hpn` | **HPN-SSH**, quarterly. High-performance networking patches: faster bulk transfers over high-latency links. | Alternative build. |
-| `pkg-latest-hpn` | **HPN-SSH**, latest. High-performance networking patches, rolling package updates. | Alternative build. |
-
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -132,6 +125,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **OpenSSH Server** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install openssh-server
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -191,6 +192,14 @@ Save as `bastille-compose.yml`, then run `bastille up`.
 | Port | Protocol | Description |
 |------|----------|-------------|
 | `2222` | TCP | SSH |
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` / `pkg` | **FreeBSD Quarterly**. openssh-portable from stable, tested packages. | Most users — recommended. |
+| `pkg-latest` | **FreeBSD Latest**. openssh-portable, rolling package updates. | Alternative build. |
+| `pkg-hpn` | **HPN-SSH**, quarterly. High-performance networking patches: faster bulk transfers over high-latency links. | Alternative build. |
+| `pkg-latest-hpn` | **HPN-SSH**, latest. High-performance networking patches, rolling package updates. | Alternative build. |
 
 **Architectures:** amd64, aarch64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
