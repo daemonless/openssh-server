@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-08T20:01:45Z",
+  "generated": "2026-12-11T00:13:27Z",
   "image": "openssh-server",
   "tags": {
     "pkg-amd64": {
-      "app_version": "10.6.p2_1,1",
+      "app_version": "10.6.p2_2,1",
       "arch": "amd64",
-      "generated": "2026-12-03T10:00:34Z",
+      "generated": "2026-12-11T00:12:37Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -70,7 +70,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -196,7 +196,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -217,7 +217,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -288,7 +288,7 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
@@ -323,14 +323,14 @@
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
               "OPENSSH"
             ],
             "name": "openssh-portable",
-            "version": "10.6.p2_1,1"
+            "version": "10.6.p2_2,1"
           },
           {
             "licenses": [
@@ -751,9 +751,9 @@
       }
     },
     "pkg-latest-amd64": {
-      "app_version": "10.6.p2_1,1",
+      "app_version": "10.6.p2_2,1",
       "arch": "amd64",
-      "generated": "2026-12-01T10:14:45Z",
+      "generated": "2026-12-11T00:13:01Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -818,7 +818,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -909,7 +909,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-pam",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -944,7 +944,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -965,7 +965,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -1036,7 +1036,7 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
@@ -1071,14 +1071,14 @@
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
               "OPENSSH"
             ],
             "name": "openssh-portable",
-            "version": "10.6.p2_1,1"
+            "version": "10.6.p2_2,1"
           },
           {
             "licenses": [
