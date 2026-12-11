@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-08T20:50:42Z",
+  "generated": "2026-12-11T01:14:35Z",
   "image": "openssh-server",
   "tags": {
     "pkg-aarch64": {
       "app_version": "10.6.p2_1,1",
       "arch": "aarch64",
-      "generated": "2026-12-08T20:47:00Z",
+      "generated": "2026-12-11T01:10:43Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -379,7 +379,7 @@
     "pkg-hpn-aarch64": {
       "app_version": "10.6.p2_1,1",
       "arch": "aarch64",
-      "generated": "2026-12-08T20:47:08Z",
+      "generated": "2026-12-11T01:10:51Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -753,7 +753,7 @@
     "pkg-latest-aarch64": {
       "app_version": "10.6.p2_1,1",
       "arch": "aarch64",
-      "generated": "2026-12-08T20:47:04Z",
+      "generated": "2026-12-11T01:10:47Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1127,7 +1127,7 @@
     "pkg-latest-hpn-aarch64": {
       "app_version": "10.6.p2_1,1",
       "arch": "aarch64",
-      "generated": "2026-12-08T20:47:12Z",
+      "generated": "2026-12-11T01:10:56Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
