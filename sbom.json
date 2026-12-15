@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-11T00:13:27Z",
+  "generated": "2026-12-15T15:17:38Z",
   "image": "openssh-server",
   "tags": {
     "pkg-amd64": {
-      "app_version": "10.6.p2_2,1",
+      "app_version": "10.6.p2_3,1",
       "arch": "amd64",
-      "generated": "2026-12-11T00:12:37Z",
+      "generated": "2026-12-15T15:16:57Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -259,7 +259,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -330,7 +330,7 @@
               "OPENSSH"
             ],
             "name": "openssh-portable",
-            "version": "10.6.p2_2,1"
+            "version": "10.6.p2_3,1"
           },
           {
             "licenses": [
