@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T15:17:38Z",
+  "generated": "2026-12-17T22:59:03Z",
   "image": "openssh-server",
   "tags": {
     "pkg-amd64": {
@@ -751,9 +751,9 @@
       }
     },
     "pkg-latest-amd64": {
-      "app_version": "10.6.p2_2,1",
+      "app_version": "10.6.p2_3,1",
       "arch": "amd64",
-      "generated": "2026-12-11T00:13:01Z",
+      "generated": "2026-12-17T22:58:15Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1007,7 +1007,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -1043,14 +1043,14 @@
               "BSD3CLAUSE"
             ],
             "name": "ldns",
-            "version": "1.9.2_1"
+            "version": "1.9.2_2"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libcbor",
-            "version": "0.15.0"
+            "version": "0.15.1"
           },
           {
             "licenses": [
@@ -1078,7 +1078,7 @@
               "OPENSSH"
             ],
             "name": "openssh-portable",
-            "version": "10.6.p2_2,1"
+            "version": "10.6.p2_3,1"
           },
           {
             "licenses": [
