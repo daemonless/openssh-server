@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T23:44:34Z",
+  "generated": "2027-01-01T21:08:43Z",
   "image": "openssh-server",
   "tags": {
     "pkg-amd64": {
@@ -744,9 +744,9 @@
       }
     },
     "pkg-latest-amd64": {
-      "app_version": "10.7.p1,1",
+      "app_version": "10.7.p2,1",
       "arch": "amd64",
-      "generated": "2026-12-29T21:18:52Z",
+      "generated": "2027-01-01T21:08:03Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -999,6 +999,13 @@
             "licenses": [
               "BSD2CLAUSE"
             ],
+            "name": "daemonless-tools",
+            "version": "0.1.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
             "name": "dsu",
             "version": "0.1.1"
           },
@@ -1057,7 +1064,7 @@
               "OPENSSH"
             ],
             "name": "openssh-portable",
-            "version": "10.7.p1,1"
+            "version": "10.7.p2,1"
           },
           {
             "licenses": [
@@ -1078,7 +1085,7 @@
               "sudo"
             ],
             "name": "sudo",
-            "version": "1.9.17p2_5"
+            "version": "1.9.17p2_6"
           }
         ],
         "go": [],
@@ -1092,7 +1099,7 @@
       "source": "pkg",
       "summary": {
         "dotnet": 0,
-        "freebsd": 47,
+        "freebsd": 48,
         "go": 0,
         "java": 0,
         "node": 0,
@@ -1100,7 +1107,7 @@
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 47
+        "total": 48
       }
     },
     "pkg-latest-hpn-amd64": {
