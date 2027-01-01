@@ -3,7 +3,7 @@ name: openssh-server
 x-daemonless:
   title: "OpenSSH Server"
   icon: ":material-console-network:"
-  category: "Infrastructure"
+  category: "Networking"
   description: "SSH and SFTP into a container: one user, key or password login, optional sudo."
   license: "SSH-OpenSSH"
   repo_url: "https://github.com/daemonless/openssh-server"
